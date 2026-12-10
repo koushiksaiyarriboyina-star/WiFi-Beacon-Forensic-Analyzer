@@ -1,0 +1,17 @@
+WI-FI BEACON FORENSIC ANALYSIS
+================================
+
+Evidence File: combined_dataset.csv
+Total Records: 204
+Normal Records: 100
+Anomaly Indicators: 104
+
+Classification Summary:
+Final Classification
+ANOMALY INDICATOR    104
+NORMAL               100
+
+Current SHA-256:
+b732ccdb8f22787b1479205a2c0e3c99ad067132c0ca1349c1c79a43a52a6998
+
+Anomaly indicators are not proof of an attack.
